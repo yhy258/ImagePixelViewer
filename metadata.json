@@ -1,0 +1,5 @@
+{
+  "name": "ImagePixelViewer - Image Analysis Dashboard",
+  "description": "A high-performance client-side image analysis tool for inspecting bit-depth, histograms, and comparing image quality using PSNR and SSIM metrics.",
+  "requestFramePermissions": []
+}
